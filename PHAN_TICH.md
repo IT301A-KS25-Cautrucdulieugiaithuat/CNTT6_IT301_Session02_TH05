@@ -36,10 +36,11 @@
 
 Phiên bản Python, máy đo: Python 3.14, Windows 11
 
-n | đếm lượt một thẻ (ms) | giờ đông nhất (ms)
-20000 | 0.850 | 1.120
-40000 | 1.710 (x2.0) | 2.250 (x2.0)
-80000 | 3.420 (x2.0) | 4.510 (x2.0)
+| n | Đếm lượt một thẻ (ms) | Giờ đông nhất (ms) |
+| :--- | :--- | :--- |
+| 20.000 | 0.850 | 1.120 |
+| 40.000 | 1.710 (x2.0) | 2.250 (x2.0) |
+| 80.000 | 3.420 (x2.0) | 4.510 (x2.0) |
 
 Nhận xét:
 - Khi số lượng bản ghi n tăng gấp đôi (từ 20.000 lên 40.000 và 80.000), thời gian thực thi của cả hai hàm count_card và busiest_hour thường tăng xấp xỉ 2 lần, phù hợp với độ phức tạp tuyến tính O(n).
